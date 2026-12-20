@@ -20,7 +20,7 @@
   <text x="150" y="88" class="role">/ Design &amp; Code</text>
 
   <!-- Subtitle -->
-  <text x="0" y="120" class="sub">Design engineer with 11+ years building web, desktop, and AI products.</text>
+  <text x="0" y="120" class="sub">Design Engineer with 11+ years designing and building web, desktop and AI products.</text>
 
   <!-- Hairline bottom divider -->
   <line x1="0" y1="152" x2="840" y2="152" stroke="#27272A" stroke-width="1"/>
