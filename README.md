@@ -9,9 +9,9 @@ I design and build software. For the past 11+ years I've worked with startups an
 <sub>&nbsp;</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/workflow-light.svg" />
-  <img alt="Workflow from prototype to system, control, and code" src="./assets/workflow-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/workflow-light.svg?v=2" />
+  <img alt="Workflow from prototype to system, control, and code" src="./assets/workflow-light.svg?v=2" width="100%" />
 </picture>
 
 <sub>&nbsp;</sub>
@@ -32,26 +32,16 @@ I usually stay with a feature from the first rough prototype through the final c
 
 ### What I use
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=2" />
-  <img align="left" alt="Intersection of design, engineering, and AI" src="./assets/stack-light.svg?v=2" width="216" />
-</picture>
-
 Design systems, prototyping, Figma, DesignOps, and accessibility on the design side. TypeScript, React, HTML/CSS, and Rust (Tauri) desktop apps on the engineering side.
 
 On the AI side, I work across the main model providers and coding harnesses like Antigravity, Claude Code, Hermes, and Pi. I also run local setups with Ollama and ComfyUI. Beyond text, I work with generative AI for image, video, and audio, and I'm starting to explore 3D.
 
-<br clear="left" />
-
 ### Curated lists
 
-<sub>&nbsp;</sub>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stars-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stars-light.svg" />
-  <img alt="Unsorted starred repositories organized into topic lists" src="./assets/stars-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stars-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stars-light.svg?v=2" />
+  <img alt="Unsorted starred repositories organized into topic lists" src="./assets/stars-light.svg?v=2" width="100%" />
 </picture>
 
 <sub>&nbsp;</sub>
@@ -60,17 +50,9 @@ I spend a lot of time exploring GitHub and keeping track of what other people ar
 
 ### Now
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/now-light.svg?v=2" />
-  <img align="left" alt="Open to full-time, advisory, and freelance roles in the US West Coast timezone, writing about AI" src="./assets/now-light.svg?v=2" width="216" />
-</picture>
-
 Open to full-time Design Engineer roles, advisory, and freelance work. I'm flexible on remote, hybrid, or onsite in the US West Coast timezone, and I care most about working on AI products with teams that value real input instead of handing over a list of tasks.
 
 Spending more time writing about designing for AI and designing with AI.
-
-<br clear="left" />
 
 ### Client work
 
