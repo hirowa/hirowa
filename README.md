@@ -26,10 +26,6 @@ Design systems, prototyping, Figma, DesignOps, and accessibility on the design s
 
 On the AI side, I work across the main model providers and coding harnesses like Antigravity, Claude Code, Hermes, and Pi. I also run local setups with Ollama and ComfyUI. Beyond text, I work with generative AI for image, video, and audio, and I'm starting to explore 3D.
 
-### Now
-
-Building small desktop AI and media tools (`DecisionBench`, `chroma-studio`, `wa-pulse`), experimenting with local setups in Ollama and ComfyUI, and starting to explore generative 3D.
-
 ### Client work
 
 Case studies for SurePulse, GrantFundr, ACS, and Desinfla are on [hiro.mx](https://hiro.mx).
