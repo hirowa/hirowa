@@ -6,7 +6,7 @@
 
 I design and build software. For the past 11+ years I've worked with startups and larger teams to ship over 50 products across 15 countries, mostly in AI, finance, health, and business tools.
 
-<br />
+<sub>&nbsp;</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-dark.svg" />
@@ -14,7 +14,7 @@ I design and build software. For the past 11+ years I've worked with startups an
   <img alt="Workflow from prototype to system, control, and code" src="./assets/workflow-light.svg" width="100%" />
 </picture>
 
-<br />
+<sub>&nbsp;</sub>
 
 I usually stay with a feature from the first rough prototype through the final code, rather than handing off static mockups. I spend a lot of time on component systems, Figma tooling, layout, speed, and keyboard support so the finished app behaves the way it was designed. On AI work, I focus on giving people clear controls so they can tell what the software is doing and step in when needed.
 
@@ -33,9 +33,9 @@ I usually stay with a feature from the first rough prototype through the final c
 ### What I use
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-  <img align="left" alt="Intersection of design, engineering, and AI" src="./assets/stack-light.svg" width="216" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=2" />
+  <img align="left" alt="Intersection of design, engineering, and AI" src="./assets/stack-light.svg?v=2" width="216" />
 </picture>
 
 Design systems, prototyping, Figma, DesignOps, and accessibility on the design side. TypeScript, React, HTML/CSS, and Rust (Tauri) desktop apps on the engineering side.
@@ -46,22 +46,24 @@ On the AI side, I work across the main model providers and coding harnesses like
 
 ### Curated lists
 
+<sub>&nbsp;</sub>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stars-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/stars-light.svg" />
   <img alt="Unsorted starred repositories organized into topic lists" src="./assets/stars-light.svg" width="100%" />
 </picture>
 
-<br />
+<sub>&nbsp;</sub>
 
 I spend a lot of time exploring GitHub and keeping track of what other people are building, so my [Stars page](https://github.com/hirowa?tab=stars) has grown massive. I keep everything sorted into topic lists so it's actually usable, covering AI models, agents, coding harnesses, and local setups, plus image, video, audio, and 3D tools, design engineering resources, web and desktop apps, automation, finance, security, and reference guides.
 
 ### Now
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/now-light.svg" />
-  <img align="left" alt="Open to full-time, advisory, and freelance roles in the US West Coast timezone, writing about AI" src="./assets/now-light.svg" width="216" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/now-light.svg?v=2" />
+  <img align="left" alt="Open to full-time, advisory, and freelance roles in the US West Coast timezone, writing about AI" src="./assets/now-light.svg?v=2" width="216" />
 </picture>
 
 Open to full-time Design Engineer roles, advisory, and freelance work. I'm flexible on remote, hybrid, or onsite in the US West Coast timezone, and I care most about working on AI products with teams that value real input instead of handing over a list of tasks.
