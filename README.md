@@ -26,17 +26,17 @@ I usually stay with a feature from the first rough prototype through the final c
 
 **Design:** design systems, prototyping, Figma, DesignOps, and accessibility. **Engineering:** TypeScript, React, HTML/CSS, and Rust (Tauri) desktop apps.
 
-🤖 **AI:** main model providers and coding harnesses like Antigravity, Claude Code, Hermes, and Pi. I also run local setups with Ollama and ComfyUI. Beyond text, I work with generative AI for image, video, and audio, and I'm starting to explore 3D.
+**AI:** main model providers and coding harnesses like Antigravity, Claude Code, Hermes, and Pi. I also run local setups with Ollama and ComfyUI. Beyond text, I work with generative AI for image, video, and audio, and I'm starting to explore 3D 🧊.
 
 ### Curated lists
 
-I spend a lot of time exploring GitHub and keeping track of what other people are building, so my ⭐ [**Stars page**](https://github.com/hirowa?tab=stars) has grown massive. I keep everything sorted into topic lists so it's actually usable, covering AI models, agents, coding harnesses, and local setups, plus image, video, audio, and 3D tools, design engineering resources, web and desktop apps, automation, finance, security, and reference guides.
+I spend a lot of time exploring GitHub and keeping track of what other people are building, so my [**Stars page**](https://github.com/hirowa?tab=stars) ⭐ has grown massive. I keep everything sorted into topic lists so it's actually usable, covering AI models, agents, coding harnesses, and local setups, plus image, video, audio, and 3D tools, design engineering resources, web and desktop apps, automation, finance, security, and reference guides.
 
 ### Now
 
-🟢 Open to **full-time Design Engineer roles, advisory, and freelance work**. I'm flexible on remote, hybrid, or onsite, and I care most about working on AI products with teams that value real input instead of handing over a list of tasks.
+Open to **full-time Design Engineer roles, advisory, and freelance work**. I'm flexible on remote, hybrid, or onsite, and I care most about working on AI products with teams that value real input instead of handing over a list of tasks.
 
-Spending more time writing about **designing for AI** and **designing with AI**.
+Spending more time writing ✍️ about **designing for AI** and **designing with AI**.
 
 ### Client work
 
