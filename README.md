@@ -8,6 +8,12 @@ I design and build software. For the past 11+ years I've worked with startups an
 
 I usually stay with a feature from the first rough prototype through the final code, rather than handing off static mockups. I spend a lot of time on component systems, Figma tooling, layout, speed, and keyboard support so the finished app behaves the way it was designed. On AI work, I focus on giving people clear controls so they can tell what the software is doing and step in when needed.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/workflow-light.svg" />
+  <img alt="Workflow from prototype to system, control, and code" src="./assets/workflow-light.svg" width="100%" />
+</picture>
+
 ### Projects
 
 | Project | What it does | Built with |
@@ -26,15 +32,21 @@ Design systems, prototyping, Figma, DesignOps, and accessibility on the design s
 
 On the AI side, I work across the main model providers and coding harnesses like Antigravity, Claude Code, Hermes, and Pi. I also run local setups with Ollama and ComfyUI. Beyond text, I work with generative AI for image, video, and audio, and I'm starting to explore 3D.
 
+### Curated lists
+
+I spend a lot of time exploring GitHub and keeping track of what other people are building, so my [Stars page](https://github.com/hirowa?tab=stars) has grown massive. I keep everything sorted into topic lists so it's actually usable, covering AI models, agents, coding harnesses, and local setups, plus image, video, audio, and 3D tools, design engineering resources, web and desktop apps, automation, finance, security, and reference guides.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stars-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stars-light.svg" />
+  <img alt="Unsorted starred repositories organized into topic lists" src="./assets/stars-light.svg" width="100%" />
+</picture>
+
 ### Now
 
 Open to full-time Design Engineer roles, advisory, and freelance work. I'm flexible on remote, hybrid, or onsite in the US West Coast timezone, and I care most about working on AI products with teams that value real input instead of handing over a list of tasks.
 
 Spending more time writing about designing for AI and designing with AI.
-
-### Curated lists
-
-I spend a lot of time exploring GitHub and keeping track of what other people are building, so my [Stars page](https://github.com/hirowa?tab=stars) has grown massive. I keep everything sorted into topic lists so it's actually usable, covering AI models, agents, coding harnesses, and local setups, plus image, video, audio, and 3D tools, design engineering resources, web and desktop apps, automation, finance, security, and reference guides.
 
 ### Client work
 
