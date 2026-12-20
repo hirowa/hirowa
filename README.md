@@ -26,7 +26,7 @@ I usually stay with a feature from the first rough prototype through the final c
 
 Day to day I jump between **design systems, prototyping, Figma, DesignOps, and accessibility**, and shipping with **TypeScript, React, HTML/CSS, and Rust (Tauri)** for desktop apps.
 
-For AI, I bounce across the main model providers and coding harnesses like Antigravity, Claude Code, Hermes, and Pi, plus **local setups** 🧪 with Ollama and ComfyUI. Beyond text, I work with generative AI for image, video, and audio, and I'm starting to explore 3D.
+For AI, I bounce across the main model providers and coding harnesses like Antigravity, Claude Code, Hermes, and Pi, plus **local setups** with 🦙 Ollama and ComfyUI. Beyond text, I work with generative AI for image, video, and audio, and I'm starting to explore 3D.
 
 ### Curated lists
 
