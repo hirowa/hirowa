@@ -24,13 +24,13 @@ I usually stay with a feature from the first rough prototype through the final c
 
 ### What I use
 
-**Design:** design systems, prototyping, Figma, DesignOps, and accessibility. **Engineering:** TypeScript, React, HTML/CSS, and Rust (Tauri) desktop apps.
+Day to day I jump between **design systems, prototyping, Figma, DesignOps, and accessibility**, and shipping with **TypeScript, React, HTML/CSS, and Rust (Tauri)** for desktop apps.
 
-**AI:** main model providers and coding harnesses like Antigravity, Claude Code, Hermes, and Pi. I also run local setups with Ollama and ComfyUI. Beyond text, I work with generative AI for image, video, and audio, and I'm starting to explore 3D 🧊.
+For AI, I bounce across the main model providers and coding harnesses like Antigravity, Claude Code, Hermes, and Pi, plus **local setups** 🧪 with Ollama and ComfyUI. Beyond text, I work with generative AI for image, video, and audio, and I'm starting to explore 3D.
 
 ### Curated lists
 
-I spend a lot of time exploring GitHub and keeping track of what other people are building, so my [**Stars page**](https://github.com/hirowa?tab=stars) ⭐ has grown massive. I keep everything sorted into topic lists so it's actually usable, covering AI models, agents, coding harnesses, and local setups, plus image, video, audio, and 3D tools, design engineering resources, web and desktop apps, automation, finance, security, and reference guides.
+I spend a lot of time exploring GitHub and keeping track of what other people are building, so my ⭐ [**Stars page**](https://github.com/hirowa?tab=stars) has grown massive. I keep everything sorted into topic lists so it's actually usable, covering AI models, agents, coding harnesses, and local setups, plus image, video, audio, and 3D tools, design engineering resources, web and desktop apps, automation, finance, security, and reference guides.
 
 ### Now
 
