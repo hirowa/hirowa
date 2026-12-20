@@ -22,7 +22,9 @@ I usually stay with a feature from the first rough prototype through the final c
 
 ### What I use
 
-Design systems, prototyping, Figma, DesignOps, and accessibility on the design side. TypeScript, React, HTML/CSS, and Rust (Tauri) desktop apps on the engineering side. For AI projects, I prototype interfaces, wire up workflows, and test how reliably models hold up on real tasks.
+Design systems, prototyping, Figma, DesignOps, and accessibility on the design side. TypeScript, React, HTML/CSS, and Rust (Tauri) desktop apps on the engineering side.
+
+On the AI side, I work across the main model providers and coding harnesses like Antigravity, Claude Code, Hermes, and Pi. I also run local setups with Ollama and ComfyUI. Beyond text, I work with generative AI for image, video, and audio, and I'm starting to explore 3D.
 
 ### Client work
 
