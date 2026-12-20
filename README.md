@@ -30,7 +30,7 @@ On the AI side, I work across the main model providers and coding harnesses like
 
 Open to full-time Design Engineer roles, advisory, and freelance work. I'm flexible on remote, hybrid, or onsite in the US West Coast timezone, and I care most about working on AI products with teams that value real input instead of handing over a list of tasks.
 
-I'm also planning to start sharing more publicly about both designing for AI and designing with AI. Outside of work, I play Rainbow Six Siege, collect music across pretty much any genre, and spend time trying new food.
+Spending more time writing about designing for AI and designing with AI.
 
 ### Client work
 
