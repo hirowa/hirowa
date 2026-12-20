@@ -16,6 +16,12 @@ I usually stay with a feature from the first rough prototype through the final c
 
 ### Projects
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
+  <img alt="Desktop, web, plugin, and AI projects" src="./assets/projects-light.svg" width="100%" />
+</picture>
+
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
 | [chroma-studio](https://github.com/hirowa/chroma-studio) | Desktop app for color grading photos and video, live previews, and AI presets | `React` `TypeScript` `Rust` `WebGL` |
@@ -28,13 +34,17 @@ I usually stay with a feature from the first rough prototype through the final c
 
 ### What I use
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img alt="Intersection of design, engineering, and AI" src="./assets/stack-light.svg" width="100%" />
+</picture>
+
 Design systems, prototyping, Figma, DesignOps, and accessibility on the design side. TypeScript, React, HTML/CSS, and Rust (Tauri) desktop apps on the engineering side.
 
 On the AI side, I work across the main model providers and coding harnesses like Antigravity, Claude Code, Hermes, and Pi. I also run local setups with Ollama and ComfyUI. Beyond text, I work with generative AI for image, video, and audio, and I'm starting to explore 3D.
 
 ### Curated lists
-
-I spend a lot of time exploring GitHub and keeping track of what other people are building, so my [Stars page](https://github.com/hirowa?tab=stars) has grown massive. I keep everything sorted into topic lists so it's actually usable, covering AI models, agents, coding harnesses, and local setups, plus image, video, audio, and 3D tools, design engineering resources, web and desktop apps, automation, finance, security, and reference guides.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stars-dark.svg" />
@@ -42,13 +52,27 @@ I spend a lot of time exploring GitHub and keeping track of what other people ar
   <img alt="Unsorted starred repositories organized into topic lists" src="./assets/stars-light.svg" width="100%" />
 </picture>
 
+I spend a lot of time exploring GitHub and keeping track of what other people are building, so my [Stars page](https://github.com/hirowa?tab=stars) has grown massive. I keep everything sorted into topic lists so it's actually usable, covering AI models, agents, coding harnesses, and local setups, plus image, video, audio, and 3D tools, design engineering resources, web and desktop apps, automation, finance, security, and reference guides.
+
 ### Now
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/now-light.svg" />
+  <img alt="Open to full-time, advisory, and freelance roles in the US West Coast timezone, writing about AI" src="./assets/now-light.svg" width="100%" />
+</picture>
 
 Open to full-time Design Engineer roles, advisory, and freelance work. I'm flexible on remote, hybrid, or onsite in the US West Coast timezone, and I care most about working on AI products with teams that value real input instead of handing over a list of tasks.
 
 Spending more time writing about designing for AI and designing with AI.
 
 ### Client work
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/client-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/client-light.svg" />
+  <img alt="Selected client case studies archive on hiro.mx" src="./assets/client-light.svg" width="100%" />
+</picture>
 
 Case studies for SurePulse, GrantFundr, ACS, and Desinfla are on [hiro.mx](https://hiro.mx).
 

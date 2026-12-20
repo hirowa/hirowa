@@ -1,0 +1,54 @@
+<svg width="840" height="72" viewBox="0 0 840 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Selected client case studies archive on hiro.mx">
+  <style>
+    .lbl { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 9px; letter-spacing: 0.14em; fill: #71717A; }
+    .hi { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: 0.14em; fill: #A1A1AA; }
+  </style>
+
+  <!-- Hairline frame -->
+  <line x1="0" y1="1" x2="840" y2="1" stroke="#27272A" stroke-width="1"/>
+  <line x1="0" y1="71" x2="840" y2="71" stroke="#27272A" stroke-width="1"/>
+
+  <!-- Baseline guide -->
+  <line x1="20" y1="32" x2="710" y2="32" stroke="#27272A" stroke-width="1" stroke-dasharray="2 4"/>
+
+  <!-- Plate 01: pulse waveform -->
+  <g transform="translate(28, 14)">
+    <rect x="0" y="0" width="128" height="36" rx="3" stroke="#52525B" stroke-width="1"/>
+    <path d="M12 20 L34 20 L42 10 L50 26 L58 14 L64 20 L116 20" stroke="#A1A1AA" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+    <circle cx="50" cy="26" r="2" fill="#10B981"/>
+  </g>
+  <text x="28" y="61" class="lbl">01</text>
+
+  <!-- Plate 02: progression bars -->
+  <g transform="translate(196, 14)">
+    <rect x="0" y="0" width="128" height="36" rx="3" stroke="#52525B" stroke-width="1"/>
+    <rect x="18" y="21" width="14" height="7" rx="1" stroke="#52525B" stroke-width="1"/>
+    <rect x="40" y="16" width="14" height="12" rx="1" stroke="#71717A" stroke-width="1"/>
+    <rect x="62" y="12" width="14" height="16" rx="1" stroke="#71717A" stroke-width="1"/>
+    <rect x="84" y="8" width="14" height="20" rx="1" stroke="#A1A1AA" stroke-width="1"/>
+  </g>
+  <text x="196" y="61" class="lbl">02</text>
+
+  <!-- Plate 03: structured grid -->
+  <g transform="translate(364, 14)">
+    <rect x="0" y="0" width="128" height="36" rx="3" stroke="#52525B" stroke-width="1"/>
+    <rect x="18" y="8" width="40" height="8" rx="1" stroke="#71717A" stroke-width="1"/>
+    <rect x="64" y="8" width="46" height="8" rx="1" stroke="#52525B" stroke-width="1"/>
+    <rect x="18" y="20" width="24" height="8" rx="1" stroke="#52525B" stroke-width="1"/>
+    <rect x="48" y="20" width="62" height="8" rx="1" stroke="#A1A1AA" stroke-width="1"/>
+  </g>
+  <text x="364" y="61" class="lbl">03</text>
+
+  <!-- Plate 04: calm radial rings -->
+  <g transform="translate(532, 14)">
+    <rect x="0" y="0" width="128" height="36" rx="3" stroke="#52525B" stroke-width="1"/>
+    <circle cx="64" cy="18" r="11" stroke="#3F3F46" stroke-width="1"/>
+    <circle cx="64" cy="18" r="7" stroke="#71717A" stroke-width="1"/>
+    <circle cx="64" cy="18" r="3" stroke="#A1A1AA" stroke-width="1"/>
+  </g>
+  <text x="532" y="61" class="lbl">04</text>
+
+  <!-- Right: archive pointer -->
+  <path d="M696 32 L726 32 M721 27 L726 32 L721 37" stroke="#71717A" stroke-width="1.2" fill="none"/>
+  <text x="812" y="35" text-anchor="end" class="hi">HIRO.MX</text>
+</svg>
