@@ -4,7 +4,7 @@
   <img alt="HiroWa, Design Engineer" src="./assets/header-light.svg" width="100%" />
 </picture>
 
-I design and build software. For the past 11+ years I've worked with startups and larger teams to ship over 50 products across 15 countries, mostly in AI, finance, health, and business tools.
+Over the past 11+ years I've worked with startups and larger teams to ship 50+ products across 15 countries, mostly in AI, finance, health, and business tools.
 
 <sub>&nbsp;</sub>
 
@@ -16,7 +16,7 @@ I design and build software. For the past 11+ years I've worked with startups an
 
 <sub>&nbsp;</sub>
 
-I usually stay with a feature from the first rough prototype through the final code, rather than handing off static mockups. I spend a lot of time on component systems, Figma tooling, layout, speed, and keyboard support so the finished app behaves the way it was designed. On AI work, I focus on giving people clear controls so they can tell what the software is doing and step in when needed.
+I stay with a feature from rough prototype through final code instead of handing off static mockups, sweating component systems, Figma tooling, layout, speed, and keyboard support. On AI products, I focus on clear controls so people can see what the software is doing and step in when needed.
 
 ### Projects
 
@@ -32,9 +32,9 @@ I usually stay with a feature from the first rough prototype through the final c
 
 ### What I use
 
-Design systems, prototyping, Figma, DesignOps, and accessibility on the design side. TypeScript, React, HTML/CSS, and Rust (Tauri) desktop apps on the engineering side.
+Design systems, prototyping, Figma, DesignOps, and accessibility. TypeScript, React, HTML/CSS, and Rust (Tauri) desktop apps.
 
-On the AI side, I work across the main model providers and coding harnesses like Antigravity, Claude Code, Hermes, and Pi. I also run local setups with Ollama and ComfyUI. Beyond text, I work with generative AI for image, video, and audio, and I'm starting to explore 3D.
+AI across the main model providers and coding harnesses (Antigravity, Claude Code, Hermes, Pi), plus local setups with Ollama and ComfyUI. Generative AI for image, video, and audio, and exploring 3D.
 
 ### Curated lists
 
@@ -46,13 +46,11 @@ On the AI side, I work across the main model providers and coding harnesses like
 
 <sub>&nbsp;</sub>
 
-I spend a lot of time exploring GitHub and keeping track of what other people are building, so my [Stars page](https://github.com/hirowa?tab=stars) has grown massive. I keep everything sorted into topic lists so it's actually usable, covering AI models, agents, coding harnesses, and local setups, plus image, video, audio, and 3D tools, design engineering resources, web and desktop apps, automation, finance, security, and reference guides.
+I keep my [Stars page](https://github.com/hirowa?tab=stars) sorted into topic lists covering AI models, agents, coding harnesses, and local setups, plus image, video, audio, and 3D tools, design engineering, web and desktop apps, automation, finance, security, and guides.
 
 ### Now
 
-Open to full-time Design Engineer roles, advisory, and freelance work. I'm flexible on remote, hybrid, or onsite in the US West Coast timezone, and I care most about working on AI products with teams that value real input instead of handing over a list of tasks.
-
-Spending more time writing about designing for AI and designing with AI.
+Open to full-time Design Engineer roles, advisory, and freelance work (remote, hybrid, or onsite) with AI teams that value real input. Currently writing about designing for and with AI.
 
 ### Client work
 
