@@ -32,6 +32,10 @@ Open to full-time Design Engineer roles, advisory, and freelance work. I'm flexi
 
 Spending more time writing about designing for AI and designing with AI.
 
+### Curated lists
+
+I keep my starred repos sorted into topic lists on my [Stars page](https://github.com/hirowa?tab=stars) so things are easy to find later. Most of them cover AI models, agents, coding harnesses, and local setups, along with image, video, audio, and 3D tools, design engineering resources, web and desktop apps, automation, finance, security, and reference guides.
+
 ### Client work
 
 Case studies for SurePulse, GrantFundr, ACS, and Desinfla are on [hiro.mx](https://hiro.mx).
