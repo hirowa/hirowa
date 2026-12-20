@@ -6,13 +6,13 @@
 
 I design and build software. For the past 11+ years I've worked with startups and larger teams to ship over 50 products across 15 countries, mostly in AI, finance, health, and business tools.
 
-I usually stay with a feature from the first rough prototype through the final code, rather than handing off static mockups. I spend a lot of time on component systems, Figma tooling, layout, speed, and keyboard support so the finished app behaves the way it was designed. On AI work, I focus on giving people clear controls so they can tell what the software is doing and step in when needed.
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/workflow-light.svg" />
   <img alt="Workflow from prototype to system, control, and code" src="./assets/workflow-light.svg" width="100%" />
 </picture>
+
+I usually stay with a feature from the first rough prototype through the final code, rather than handing off static mockups. I spend a lot of time on component systems, Figma tooling, layout, speed, and keyboard support so the finished app behaves the way it was designed. On AI work, I focus on giving people clear controls so they can tell what the software is doing and step in when needed.
 
 ### Projects
 
