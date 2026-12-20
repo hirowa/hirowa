@@ -1,44 +1,50 @@
-<svg width="216" height="108" viewBox="0 0 216 108" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Intersection of design, engineering, and AI">
+<svg width="216" height="144" viewBox="0 0 216 144" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Intersection of design, engineering, and AI">
   <style>
     .lbl { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 8.5px; letter-spacing: 0.14em; fill: #71717A; }
   </style>
 
   <!-- Artwork in 0..196 (20px right gutter for GitHub float spacing) -->
-  <rect x="0.5" y="0.5" width="195" height="107" rx="4" stroke="#27272A" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="195" height="143" rx="4" stroke="#27272A" stroke-width="1"/>
 
   <!-- Row 1: DESIGN (bezier) -->
-  <line x1="16" y1="26" x2="40" y2="14" stroke="#3F3F46" stroke-width="1"/>
-  <line x1="88" y1="14" x2="64" y2="26" stroke="#3F3F46" stroke-width="1"/>
-  <path d="M16 26 C40 14, 64 26, 88 14" stroke="#FAFAFA" stroke-width="1.2" fill="none"/>
-  <rect x="13.5" y="23.5" width="5" height="5" fill="#0D1117" stroke="#A1A1AA" stroke-width="1"/>
-  <rect x="85.5" y="11.5" width="5" height="5" fill="#0D1117" stroke="#A1A1AA" stroke-width="1"/>
-  <circle cx="40" cy="14" r="1.8" fill="#0D1117" stroke="#71717A" stroke-width="1"/>
-  <circle cx="64" cy="26" r="1.8" fill="#0D1117" stroke="#71717A" stroke-width="1"/>
-  <text x="180" y="23" text-anchor="end" class="lbl">DESIGN</text>
+  <g transform="translate(0, 8)">
+    <line x1="16" y1="26" x2="40" y2="12" stroke="#3F3F46" stroke-width="1"/>
+    <line x1="88" y1="12" x2="64" y2="26" stroke="#3F3F46" stroke-width="1"/>
+    <path d="M16 26 C40 12, 64 26, 88 12" stroke="#FAFAFA" stroke-width="1.2" fill="none"/>
+    <rect x="13.5" y="23.5" width="5" height="5" fill="#0D1117" stroke="#A1A1AA" stroke-width="1"/>
+    <rect x="85.5" y="9.5" width="5" height="5" fill="#0D1117" stroke="#A1A1AA" stroke-width="1"/>
+    <circle cx="40" cy="12" r="1.8" fill="#0D1117" stroke="#71717A" stroke-width="1"/>
+    <circle cx="64" cy="26" r="1.8" fill="#0D1117" stroke="#71717A" stroke-width="1"/>
+    <text x="180" y="22" text-anchor="end" class="lbl">DESIGN</text>
+  </g>
 
-  <line x1="14" y1="38" x2="182" y2="38" stroke="#27272A" stroke-width="1"/>
+  <line x1="14" y1="48" x2="182" y2="48" stroke="#27272A" stroke-width="1"/>
 
   <!-- Row 2: ENGINEERING (modular grid) -->
-  <rect x="16" y="47" width="18" height="7" rx="1" stroke="#71717A" stroke-width="1"/>
-  <rect x="38" y="47" width="28" height="7" rx="1" stroke="#A1A1AA" stroke-width="1"/>
-  <rect x="70" y="47" width="18" height="7" rx="1" stroke="#52525B" stroke-width="1"/>
-  <rect x="16" y="57" width="32" height="7" rx="1" stroke="#52525B" stroke-width="1"/>
-  <rect x="52" y="57" width="36" height="7" rx="1" stroke="#71717A" stroke-width="1"/>
-  <text x="180" y="58" text-anchor="end" class="lbl">CODE</text>
+  <g transform="translate(0, 56)">
+    <rect x="16" y="7" width="18" height="8" rx="1" stroke="#71717A" stroke-width="1"/>
+    <rect x="38" y="7" width="28" height="8" rx="1" stroke="#A1A1AA" stroke-width="1"/>
+    <rect x="70" y="7" width="18" height="8" rx="1" stroke="#52525B" stroke-width="1"/>
+    <rect x="16" y="19" width="32" height="8" rx="1" stroke="#52525B" stroke-width="1"/>
+    <rect x="52" y="19" width="36" height="8" rx="1" stroke="#71717A" stroke-width="1"/>
+    <text x="180" y="20" text-anchor="end" class="lbl">CODE</text>
+  </g>
 
-  <line x1="14" y1="72" x2="182" y2="72" stroke="#27272A" stroke-width="1"/>
+  <line x1="14" y1="96" x2="182" y2="96" stroke="#27272A" stroke-width="1"/>
 
   <!-- Row 3: AI (signal nodes) -->
-  <line x1="18" y1="90" x2="46" y2="82" stroke="#3F3F46" stroke-width="1"/>
-  <line x1="18" y1="90" x2="46" y2="97" stroke="#3F3F46" stroke-width="1"/>
-  <line x1="46" y1="82" x2="72" y2="90" stroke="#52525B" stroke-width="1"/>
-  <line x1="46" y1="97" x2="72" y2="90" stroke="#52525B" stroke-width="1"/>
-  <line x1="72" y1="90" x2="96" y2="90" stroke="#10B981" stroke-width="1.2" stroke-dasharray="2 2"/>
-  <circle cx="18" cy="90" r="2.2" fill="#0D1117" stroke="#71717A" stroke-width="1"/>
-  <circle cx="46" cy="82" r="2.2" fill="#0D1117" stroke="#A1A1AA" stroke-width="1"/>
-  <circle cx="46" cy="97" r="2.2" fill="#0D1117" stroke="#71717A" stroke-width="1"/>
-  <circle cx="72" cy="90" r="2.5" fill="#0D1117" stroke="#FAFAFA" stroke-width="1"/>
-  <circle cx="96" cy="90" r="5" fill="#10B981" fill-opacity="0.16"/>
-  <circle cx="96" cy="90" r="2.4" fill="#10B981"/>
-  <text x="180" y="93" text-anchor="end" class="lbl">AI</text>
+  <g transform="translate(0, 102)">
+    <line x1="18" y1="18" x2="46" y2="8" stroke="#3F3F46" stroke-width="1"/>
+    <line x1="18" y1="18" x2="46" y2="28" stroke="#3F3F46" stroke-width="1"/>
+    <line x1="46" y1="8" x2="72" y2="18" stroke="#52525B" stroke-width="1"/>
+    <line x1="46" y1="28" x2="72" y2="18" stroke="#52525B" stroke-width="1"/>
+    <line x1="72" y1="18" x2="96" y2="18" stroke="#10B981" stroke-width="1.2" stroke-dasharray="2 2"/>
+    <circle cx="18" cy="18" r="2.2" fill="#0D1117" stroke="#71717A" stroke-width="1"/>
+    <circle cx="46" cy="8" r="2.2" fill="#0D1117" stroke="#A1A1AA" stroke-width="1"/>
+    <circle cx="46" cy="28" r="2.2" fill="#0D1117" stroke="#71717A" stroke-width="1"/>
+    <circle cx="72" cy="18" r="2.5" fill="#0D1117" stroke="#FAFAFA" stroke-width="1"/>
+    <circle cx="96" cy="18" r="5" fill="#10B981" fill-opacity="0.16"/>
+    <circle cx="96" cy="18" r="2.4" fill="#10B981"/>
+    <text x="180" y="21" text-anchor="end" class="lbl">AI</text>
+  </g>
 </svg>
