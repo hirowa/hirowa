@@ -34,7 +34,7 @@ Spending more time writing about designing for AI and designing with AI.
 
 ### Curated lists
 
-I keep my starred repos sorted into topic lists on my [Stars page](https://github.com/hirowa?tab=stars) so things are easy to find later. Most of them cover AI models, agents, coding harnesses, and local setups, along with image, video, audio, and 3D tools, design engineering resources, web and desktop apps, automation, finance, security, and reference guides.
+I spend a lot of time exploring GitHub and keeping track of what other people are building, so my [Stars page](https://github.com/hirowa?tab=stars) has grown massive. I keep everything sorted into topic lists so it's actually usable, covering AI models, agents, coding harnesses, and local setups, plus image, video, audio, and 3D tools, design engineering resources, web and desktop apps, automation, finance, security, and reference guides.
 
 ### Client work
 
